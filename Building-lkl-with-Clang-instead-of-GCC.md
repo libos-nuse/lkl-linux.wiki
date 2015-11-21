@@ -3,6 +3,8 @@ This branch is mostly based on patches pulled in from the [LLVMlinux](http://llv
 
 
 **How to build:**
-Simply use 
+
+Simply use
+ 
 % make CC=clang HOSTCC=clang
 

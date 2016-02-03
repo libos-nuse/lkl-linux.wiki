@@ -7,10 +7,10 @@ This wiki page describes how to prepare, setup, and use Intel DPDK software with
 
 ## Limitation
  - only tested dpdk-2.2.0, on vmxnet3 driver.
- - e1000/e1000e weren't working (it gives ```Error reading from file descriptor Input/output error```)
+ - e1000/e1000e weren't working (it gives ```Error reading from file descriptor Input/output error```) on VMWare Fusion 6.0.x
 
 ## Todo
- - need to implement RX interrupt mode PMD (but vmxnet3 doesn't support in 2.2.0, while e1000 supports)
+ - to implement RX interrupt mode PMD (but vmxnet3 doesn't support in 2.2.0, while e1000 supports) for efficient CPU usage
 
 ## how to build it
 - Build DPDK
